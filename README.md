@@ -12,7 +12,11 @@ This was a real-world social-impact project, developed free of charge for a clie
 
 I contributed to developing the technical specification and worked with a team of course graduates to build the application. A separate designer created the design mockups. The implementation was a collaborative effort; the repository does not represent my individual code alone.
 
-The features below describe the source code in this repository. Current deployment status has not been verified.
+### Historical deployment
+
+The team built both the public-facing frontend and an administration interface for managing the content of the actual website. The project was deployed to public web hosting for the client, as confirmed by the project participant. The current availability of the original hosted site, its exact address, and the deployment dates have not been independently verified.
+
+The features below describe the source code in this repository.
 
 ### Features visible in the code
 
@@ -63,7 +67,11 @@ React-застосунок для Полтавського дендропарк�
 
 Я брала участь у розробці технічного завдання та працювала над застосунком разом із командою випускників. Макети підготувала окрема дизайнерка. Реалізація була спільною роботою команди; код репозиторію не є виключно моїм особистим внеском.
 
-Нижче описано можливості, наявні у вихідному коді. Поточний стан публічного розгортання не перевірено.
+### Історичне розгортання
+
+Команда розробила як публічну частину сайту, так і адміністративний інтерфейс для керування вмістом реального сайту. За підтвердженням учасниці проєкту, застосунок був розгорнутий на публічному вебхостингу для замовника. Поточна доступність оригінального сайту, його точна адреса та дати розгортання незалежно не перевірені.
+
+Нижче описано можливості, наявні у вихідному коді.
 
 ### Функціональність, представлена в коді
 
