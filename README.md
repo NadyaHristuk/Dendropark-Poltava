@@ -4,7 +4,15 @@
 
 ## English
 
-A React web application for the Poltava dendropark. The repository contains visitor-facing pages and an administration interface. This is a team project; the description below reflects the source code currently in the repository, not a claim about a live service or individual contributions.
+A React web application for the Poltava dendropark, with visitor-facing pages and an administration interface.
+
+### Project background and my contribution
+
+This was a real-world social-impact project, developed free of charge for a client who did not have a budget for software development. It was part of a practical initiative that gave recent course graduates their first experience working on real client projects, rather than a classroom exercise.
+
+I contributed to developing the technical specification and worked with a team of course graduates to build the application. A separate designer created the design mockups. The implementation was a collaborative effort; the repository does not represent my individual code alone.
+
+The features below describe the source code in this repository. Current deployment status has not been verified.
 
 ### Features visible in the code
 
@@ -47,7 +55,15 @@ The `deploy` script is intentionally not part of local verification.
 
 ## Українська
 
-React-застосунок для Полтавського дендропарку. Репозиторій містить сторінки для відвідувачів та адміністративний інтерфейс. Це командний проєкт; наведений опис ґрунтується на поточному коді, а не на припущеннях щодо діючого сервісу чи особистого внеску окремих учасників.
+React-застосунок для Полтавського дендропарку зі сторінками для відвідувачів та адміністративним інтерфейсом.
+
+### Історія проєкту та мій внесок
+
+Це реальний соціальний проєкт, розроблений безоплатно для замовника, який не мав бюджету на розробку програмного забезпечення. Він був частиною практичної ініціативи, що давала випускникам курсу перший досвід роботи над реальними проєктами для замовників, а не лише навчальними завданнями.
+
+Я брала участь у розробці технічного завдання та працювала над застосунком разом із командою випускників. Макети підготувала окрема дизайнерка. Реалізація була спільною роботою команди; код репозиторію не є виключно моїм особистим внеском.
+
+Нижче описано можливості, наявні у вихідному коді. Поточний стан публічного розгортання не перевірено.
 
 ### Функціональність, представлена в коді
 
